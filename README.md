@@ -1,30 +1,51 @@
-<h1>Muhammad Ali</h1>
+<a name="top"></a>
 
-<h3>Product Engineer</h3>
+<h1 align="center">Muhammad Ali</h1>
+<h3 align="center">Product Engineer</h3>
+<p align="center">Agentic AI &nbsp; · &nbsp; Full-stack development &nbsp; · &nbsp; Automation</p>
 
-<p>I build browser extensions, web apps and AI tools in Lahore, Pakistan.</p>
-
-<p>
+<p align="center">
   <a href="mailto:muhammadali.aiml92@gmail.com"><img align="center" src="./assets/google-gmail.svg" width="21" alt="" />&nbsp; Email</a> &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/muhammadali38/"><img align="center" src="./assets/linkedin-icon.svg" width="20" alt="" />&nbsp; LinkedIn</a> &nbsp;&nbsp;
   <a href="https://www.instagram.com/m_ali.076/"><img align="center" src="./assets/instagram-icon.svg" width="20" alt="" />&nbsp; Instagram</a>
 </p>
 
+> *The more I learn about computation, the more curious I become about its limits.*
+>
+> Exploring the intersection of AI, intelligent systems and quantum computing.
+
+## <img src="./assets/hackersync.png" width="32" align="center" alt="" /> HackerSync
+
+Automatically save accepted HackerRank solutions to GitHub, one folder per problem. Import past submissions and skip duplicates.
+
+<p align="center">
+  <a href="https://github.com/muhammadali382/hackersync"><img src="./assets/hackersync-preview.png" width="560" alt="HackerSync in Firefox showing a synced Simple Array Sum solution with its README and Python file" /></a>
+</p>
+
+<p align="center">
+  <code>TypeScript</code> <code>Vite</code> <code>WebExtensions</code> <code>Vitest</code>
+</p>
+
+<p align="center">
+  <a href="https://addons.mozilla.org/firefox/addon/hackersync/"><img src="https://img.shields.io/badge/Firefox_Add--ons-592acb?style=flat&logo=firefoxbrowser&logoColor=white" height="25" align="center" alt="Firefox Add-ons" /></a> &nbsp;
+  <a href="https://github.com/muhammadali382/hackersync">Source code</a> &nbsp;
+  <a href="https://github.com/muhammadali382/hackersync#quick-start">Setup guide</a>
+</p>
+
 <a name="architecture--specialization"></a>
 
-## <img src="./assets/hackersync.png" width="30" align="center" alt="" /> HackerSync
+## Engineering focus
 
-<p>When HackerRank accepts a solution, my Firefox extension saves it to GitHub. It skips duplicates and can import earlier submissions.</p>
-
-<p align="center">
-  <a href="https://github.com/muhammadali382/hackersync"><img src="./assets/hackersync-preview.png" width="600" alt="HackerSync in Firefox showing a synced Simple Array Sum solution with its README and Python file" /></a>
-</p>
-
-<p align="center">
-  <a href="https://addons.mozilla.org/firefox/addon/hackersync/"><strong>Firefox Add-ons ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/muhammadali382/hackersync">Source</a> &nbsp; · &nbsp;
-  <a href="https://github.com/muhammadali382/hackersync#quick-start">Setup</a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>AI agents</strong><br/>Document search, tool calls and human approval steps with LangGraph.</td>
+    <td width="50%" valign="top"><strong>Web applications</strong><br/>React interfaces that stream responses from Python and Node.js APIs.</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Mobile apps</strong><br/>Flutter apps that save changes offline and sync when the connection returns.</td>
+    <td valign="top"><strong>Infrastructure</strong><br/>Docker deployments, database backups and releases with GitHub Actions.</td>
+  </tr>
+</table>
 
 <a name="technical-ecosystem"></a>
 
@@ -145,7 +166,14 @@
 
 <a name="engineering-analytics--telemetry"></a>
 
-## Activity
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/muhammadali382?tab=followers"><img src="https://img.shields.io/github/followers/muhammadali382?label=Followers&style=flat-square&color=2563eb" alt="Followers" /></a>
+  <a href="https://github.com/muhammadali382/hackersync/stargazers"><img src="https://img.shields.io/github/stars/muhammadali382/hackersync?label=HackerSync%20stars&style=flat-square&color=7353b6" alt="HackerSync stars" /></a>
+  <a href="https://github.com/muhammadali382?tab=achievements"><img src="https://img.shields.io/badge/Achievement-Pull_Shark-ac5607?style=flat-square" alt="Pull Shark achievement" /></a>
+  <img src="https://komarev.com/ghpvc/?username=muhammadali382&label=Profile+Views&color=087957&style=flat-square" alt="Profile views" />
+</p>
 
 <p align="center"><img src="./assets/github-activity.svg" width="600" alt="Annual contribution totals and daily activity over the last 30 days" /></p>
 
@@ -182,3 +210,19 @@
     <img src="./profile-3d-contrib/profile-green-animate.svg" width="720" alt="3D Contribution Skyline" />
   </picture>
 </p>
+
+
+---
+
+<p align="center">
+  <strong>Muhammad Ali</strong> · Product Engineer<br/>
+  <sub>Lahore, Pakistan</sub>
+</p>
+
+<p align="center">
+  <a href="mailto:muhammadali.aiml92@gmail.com"><img align="center" src="./assets/google-gmail.svg" width="21" alt="" />&nbsp; Email</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/muhammadali38/"><img align="center" src="./assets/linkedin-icon.svg" width="20" alt="" />&nbsp; LinkedIn</a> &nbsp;&nbsp;
+  <a href="https://www.instagram.com/m_ali.076/"><img align="center" src="./assets/instagram-icon.svg" width="20" alt="" />&nbsp; Instagram</a>
+</p>
+
+<p align="center"><a href="#top">↑ Back to top</a></p>
