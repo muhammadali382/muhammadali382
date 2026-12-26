@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 198" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 166" font-family="Arial, sans-serif">
   <title>Most used languages</title>
-  <rect x="1" y="1" width="638" height="196" rx="14" fill="white" stroke="#d9e2ec" />
-  <text x="26" y="39" fill="#172337" font-size="21" font-weight="700" text-anchor="start">Most used languages</text>
-  <text x="614" y="38" fill="#526379" font-size="15" font-weight="500" text-anchor="end">By code size</text>
-  <rect x="26" y="60" width="491.07" height="12" fill="#3178c6" />
-  <circle cx="32" cy="91" r="6" fill="#3178c6" />
-  <text x="48" y="96" fill="#172337" font-size="17" font-weight="500" text-anchor="start">TypeScript</text>
-  <text x="304" y="96" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">83.51%</text>
-  <rect x="517.07" y="60" width="46.97" height="12" fill="#3572a5" />
-  <circle cx="32" cy="120" r="6" fill="#3572a5" />
-  <text x="48" y="125" fill="#172337" font-size="17" font-weight="500" text-anchor="start">Python</text>
-  <text x="304" y="125" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">7.99%</text>
-  <rect x="564.03" y="60" width="25.17" height="12" fill="#e8b723" />
-  <circle cx="32" cy="149" r="6" fill="#e8b723" />
-  <text x="48" y="154" fill="#172337" font-size="17" font-weight="500" text-anchor="start">JavaScript</text>
-  <text x="304" y="154" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">4.28%</text>
-  <rect x="589.21" y="60" width="10.9" height="12" fill="#663399" />
-  <circle cx="32" cy="178" r="6" fill="#663399" />
-  <text x="48" y="183" fill="#172337" font-size="17" font-weight="500" text-anchor="start">CSS</text>
-  <text x="304" y="183" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">1.85%</text>
-  <rect x="600.11" y="60" width="8.59" height="12" fill="#e34c26" />
-  <circle cx="335" cy="91" r="6" fill="#e34c26" />
-  <text x="351" y="96" fill="#172337" font-size="17" font-weight="500" text-anchor="start">HTML</text>
-  <text x="607" y="96" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">1.46%</text>
-  <rect x="608.69" y="60" width="2.24" height="12" fill="#da5b0b" />
-  <circle cx="335" cy="120" r="6" fill="#da5b0b" />
-  <text x="351" y="125" fill="#172337" font-size="17" font-weight="500" text-anchor="start">Jupyter Notebook</text>
-  <text x="607" y="125" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">0.38%</text>
-  <rect x="610.94" y="60" width="2.14" height="12" fill="#f34b7d" />
-  <circle cx="335" cy="149" r="6" fill="#f34b7d" />
-  <text x="351" y="154" fill="#172337" font-size="17" font-weight="500" text-anchor="start">C++</text>
-  <text x="607" y="154" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">0.36%</text>
-  <rect x="613.08" y="60" width="0.54" height="12" fill="#65a30d" />
-  <circle cx="335" cy="178" r="6" fill="#65a30d" />
-  <text x="351" y="183" fill="#172337" font-size="17" font-weight="500" text-anchor="start">Shell</text>
-  <text x="607" y="183" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">0.09%</text>
-  <rect x="613.62" y="60" width="0.38" height="12" fill="#64748b" />
+  <rect x="1" y="1" width="718" height="164" rx="14" fill="white" stroke="#d9e2ec" />
+  <text x="22" y="31" fill="#172337" font-size="19" font-weight="700" text-anchor="start">Most used languages</text>
+  <text x="698" y="31" fill="#526379" font-size="15" font-weight="500" text-anchor="end">By code size</text>
+  <rect x="22" y="46" width="564.56" height="12" fill="#3178c6" />
+  <circle cx="28" cy="76" r="6" fill="#3178c6" />
+  <text x="44" y="81" fill="#172337" font-size="16" font-weight="500" text-anchor="start">TypeScript</text>
+  <text x="348" y="81" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">83.51%</text>
+  <rect x="586.56" y="46" width="54.0" height="12" fill="#f0ae25" />
+  <circle cx="28" cy="101" r="6" fill="#f0ae25" />
+  <text x="44" y="106" fill="#172337" font-size="16" font-weight="500" text-anchor="start">Python</text>
+  <text x="348" y="106" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">7.99%</text>
+  <rect x="640.56" y="46" width="28.94" height="12" fill="#f7df1e" />
+  <circle cx="28" cy="126" r="6" fill="#f7df1e" />
+  <text x="44" y="131" fill="#172337" font-size="16" font-weight="500" text-anchor="start">JavaScript</text>
+  <text x="348" y="131" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">4.28%</text>
+  <rect x="669.5" y="46" width="12.53" height="12" fill="#663399" />
+  <circle cx="28" cy="151" r="6" fill="#663399" />
+  <text x="44" y="156" fill="#172337" font-size="16" font-weight="500" text-anchor="start">CSS</text>
+  <text x="348" y="156" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">1.85%</text>
+  <rect x="682.03" y="46" width="9.87" height="12" fill="#e34c26" />
+  <circle cx="378" cy="76" r="6" fill="#e34c26" />
+  <text x="394" y="81" fill="#172337" font-size="16" font-weight="500" text-anchor="start">HTML</text>
+  <text x="698" y="81" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">1.46%</text>
+  <rect x="691.9" y="46" width="2.58" height="12" fill="#da5b0b" />
+  <circle cx="378" cy="101" r="6" fill="#da5b0b" />
+  <text x="394" y="106" fill="#172337" font-size="16" font-weight="500" text-anchor="start">Jupyter Notebook</text>
+  <text x="698" y="106" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">0.38%</text>
+  <rect x="694.48" y="46" width="2.46" height="12" fill="#f34b7d" />
+  <circle cx="378" cy="126" r="6" fill="#f34b7d" />
+  <text x="394" y="131" fill="#172337" font-size="16" font-weight="500" text-anchor="start">C++</text>
+  <text x="698" y="131" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">0.36%</text>
+  <rect x="696.94" y="46" width="0.62" height="12" fill="#65a30d" />
+  <circle cx="378" cy="151" r="6" fill="#65a30d" />
+  <text x="394" y="156" fill="#172337" font-size="16" font-weight="500" text-anchor="start">Shell</text>
+  <text x="698" y="156" fill="#45566d" font-size="16" font-weight="500" text-anchor="end">0.09%</text>
+  <rect x="697.56" y="46" width="0.44" height="12" fill="#64748b" />
 </svg>

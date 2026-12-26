@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 USER = "muhammadali382"
 OUTPUT = Path("assets")
 COLORS = {
-    "TypeScript": "#3178c6", "Python": "#3572a5", "JavaScript": "#e8b723",
+    "TypeScript": "#3178c6", "Python": "#f0ae25", "JavaScript": "#f7df1e",
     "CSS": "#663399", "HTML": "#e34c26", "Jupyter Notebook": "#da5b0b",
     "C++": "#f34b7d", "Shell": "#65a30d", "Dart": "#008b89",
 }
@@ -66,62 +66,64 @@ def text(svg, x, y, value, size=16, color="#172337", weight=500, anchor="start")
 
 
 def panel(title, height):
-    svg = ET.Element("svg", xmlns="http://www.w3.org/2000/svg", viewBox=f"0 0 640 {height}")
+    svg = ET.Element("svg", xmlns="http://www.w3.org/2000/svg", viewBox=f"0 0 720 {height}")
     svg.set("font-family", "Arial, sans-serif")
     element(svg, "title").text = title
-    element(svg, "rect", x=1, y=1, width=638, height=height-2, rx=14, fill="white", stroke="#d9e2ec")
-    text(svg, 26, 39, title, 21, weight=700)
+    element(svg, "rect", x=1, y=1, width=718, height=height-2, rx=14, fill="white", stroke="#d9e2ec")
+    text(svg, 22, 31, title, 19, weight=700)
     return svg
 
 
 def activity_chart(days):
-    svg = panel("Contributions", 236)
-    text(svg, 614, 38, "Last 365 days", 16, "#526379", anchor="end")
+    svg = panel("Contributions", 198)
+    text(svg, 698, 31, "Last 365 days", 15, "#526379", anchor="end")
     counts = [count for _, count in days]
     metrics = [
-        (26, "Total", sum(counts)),
-        (230, "Active days", sum(count > 0 for count in counts)),
-        (434, "Best day", max(counts)),
+        ("Total", sum(counts), "#1d55b8", "#eff6ff"),
+        ("Active days", sum(count > 0 for count in counts), "#087957", "#e7f8f1"),
+        ("Best day", max(counts), "#7140b3", "#f5efff"),
     ]
-    for x, label, value in metrics:
-        text(svg, x, 78, f"{value:,}", 26, weight=700)
-        text(svg, x, 100, label, 16, "#45566d")
+    for i, (label, value, color, background) in enumerate(metrics):
+        x = 22 + i * 229
+        element(svg, "rect", x=x, y=45, width=218, height=44, rx=7, fill=background)
+        text(svg, x + 12, 73, label, 16, color, 600)
+        text(svg, x + 205, 75, f"{value:,}", 23, color, 700, "end")
+
     recent = days[-30:]
     recent_counts = counts[-30:]
-    text(svg, 26, 135, f"{sum(recent_counts):,} contributions in the last 30 days", 16, "#45566d")
+    text(svg, 22, 114, f"{sum(recent_counts):,} contributions in the last 30 days", 16, "#45566d")
     peak = max(1, max(recent_counts))
-    element(svg, "path", d="M26 193H614", stroke="#e6edf3")
     for i, (day, count) in enumerate(recent):
-        x = 30 + i * 19.9
-        height = 45 * count / peak
-        bar = element(svg, "rect", x=round(x, 1), y=round(193 - max(height, 3), 1),
-                      width=13, height=round(max(height, 3), 1), rx=3,
-                      fill="#0a946e" if count else "#dbe4eb")
+        x = 22 + i * 22.8
+        height = max(3, 43 * count / peak)
+        bar = element(svg, "rect", x=round(x, 1), y=round(166 - height, 1),
+                      width=15, height=round(height, 1), rx=3,
+                      fill="#07966d" if count else "#dbe4eb")
         element(bar, "title").text = f"{day}: {count}"
         if i in (0, 7, 14, 21, 29):
-            label_x = min(589, max(51, x + 6))
-            text(svg, label_x, 218, day.strftime("%b %d"), 15, "#526379", anchor="middle")
+            label_x = min(672, max(48, x + 7))
+            text(svg, label_x, 186, day.strftime("%b %d"), 14, "#526379", anchor="middle")
     return svg
 
 
 def language_chart(totals):
     top = totals.most_common(8)
     rows = (len(top)+1)//2
-    svg = panel("Most used languages", 82 + rows * 29)
-    text(svg, 614, 38, "By code size", 15, "#526379", anchor="end")
-    x = 26
+    svg = panel("Most used languages", 66 + rows * 25)
+    text(svg, 698, 31, "By code size", 15, "#526379", anchor="end")
+    x = 22
     for i, (name, size) in enumerate(totals.most_common()):
         share = size / totals.total()
         color = COLORS.get(name, "#64748b")
-        width = 588 * share
-        element(svg, "rect", x=round(x, 2), y=60, width=round(width, 2), height=12, fill=color)
+        width = 676 * share
+        element(svg, "rect", x=round(x, 2), y=46, width=round(width, 2), height=12, fill=color)
         x += width
         if i < len(top):
-            left = 32 + (i // rows)*303
-            y = 96 + (i % rows) * 29
+            left = 28 + (i // rows)*350
+            y = 81 + (i % rows) * 25
             element(svg, "circle", cx=left, cy=y-5, r=6, fill=color)
-            text(svg, left+16, y, name, 17)
-            text(svg, left+272, y, f"{share:.2%}", 16, "#45566d", anchor="end")
+            text(svg, left+16, y, name, 16)
+            text(svg, left+320, y, f"{share:.2%}", 16, "#45566d", anchor="end")
     return svg
 
 
