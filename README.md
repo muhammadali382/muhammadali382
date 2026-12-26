@@ -1,16 +1,7 @@
 <div align="center">
 
-<!-- Top Multi-Tone Accent Rule -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,35:06B6D4,70:6366F1,100:EC4899&height=4" width="100%" alt="" />
-
-<br/>
-
 <h1>Muhammad Ali</h1>
-
-<!-- Animated Gradient Motion Tagline -->
-<p align="center">
-  <a href="https://github.com/muhammadali382"><img src="https://raw.githubusercontent.com/muhammadali382/muhammadali382/main/assets/typing-gradient.svg" alt="Muhammad Ali - Agentic AI Engineering &amp; Systems Architecture" /></a>
-</p>
+<p><strong>Product Engineer</strong></p>
 
 <!-- Primary Contact Badges with Official Brand Colors -->
 <p>
