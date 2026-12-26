@@ -1,201 +1,78 @@
-<div align="center">
+<img src="./assets/profile-header.svg" width="100%" alt="Muhammad Ali — Product Engineer" />
 
-<h1>Muhammad Ali</h1>
-<h3>Product Engineer</h3>
-
-<!-- Primary Contact Badges with Official Brand Colors -->
 <p>
-  <a href="https://github.com/muhammadali382"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/muhammadali38/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-  <a href="mailto:muhammadali.aiml92@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
-  <a href="https://www.instagram.com/m_ali.076/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram" /></a>
+  <a href="mailto:muhammadali.aiml92@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/muhammadali38/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/muhammadali382">GitHub</a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/m_ali.076/">Instagram</a>
 </p>
 
-<!-- Profile metrics and HackerSync -->
+<p>
+  <a href="https://addons.mozilla.org/firefox/addon/hackersync/"><img align="left" src="./assets/hackersync.png" width="44" height="44" alt="HackerSync logo" /></a>
+  <a href="https://github.com/muhammadali382/hackersync"><strong>HackerSync</strong></a> &nbsp; · &nbsp; <a href="https://addons.mozilla.org/firefox/addon/hackersync/">Firefox Add-ons ↗</a><br/>
+  Sync accepted HackerRank solutions to GitHub and import past submissions.
+</p>
+
+<a name="architecture--specialization"></a>
+
+## What I build
+
+<p><strong>AI agents</strong> — Workflows that search documents, call tools and pause for human approval.</p>
+
+<p><strong>Web applications</strong> — React interfaces that stream AI responses over WebSockets.</p>
+
+<p><strong>Mobile apps</strong> — Flutter apps that work offline and sync when you reconnect.</p>
+
+<p><strong>Cloud infrastructure</strong> — Container deployments, database backups and automated releases.</p>
+
+<a name="technical-ecosystem"></a>
+
+## Tech stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React" title="React" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" width="36" height="36" alt="FastAPI" title="FastAPI" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" width="36" height="36" alt="Flutter" title="Flutter" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/firebase/firebase-original.svg" width="36" height="36" alt="Firebase" title="Firebase" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker" />
+</p>
+
+<details>
+<summary>Explore the full stack by domain</summary>
+
+- **Languages** — Python, TypeScript, JavaScript, Dart, SQL, HTML and CSS
+- **AI agents** — LangGraph, LangChain, LangSmith, FastMCP, Pydantic and n8n
+- **Models and providers** — OpenAI, Claude, Gemini, Groq and Hugging Face
+- **Retrieval** — ChromaDB, FAISS, Sentence Transformers, CRAG, Self-RAG, Tavily and DuckDuckGo
+- **Web** — Next.js, React, Tailwind CSS, Vite, Bootstrap and Streamlit
+- **APIs** — FastAPI, WebSockets, Node.js and Express
+- **Mobile** — Flutter, Firebase Authentication and Cloud Firestore
+- **Data** — PostgreSQL, SQLite and MongoDB
+- **Deployment** — AWS, Docker, GitHub Actions, Vercel and Render
+- **Development** — Git, Linux, uv and Jupyter
+
+</details>
+
+<p>
+  <a href="#engineering-analytics--telemetry">Analytics</a> &nbsp; · &nbsp;
+  <a href="#contribution-pathway">Contribution snake</a> &nbsp; · &nbsp;
+  <a href="#3d-contribution-skyline">3D skyline</a>
+</p>
+
+<a name="engineering-analytics--telemetry"></a>
+
+## GitHub analytics
+
 <p>
   <a href="https://github.com/muhammadali382?tab=followers"><img src="https://img.shields.io/github/followers/muhammadali382?label=Followers&style=flat-square&color=10B981&labelColor=0F172A" alt="GitHub Followers" /></a>
   <a href="https://github.com/muhammadali382"><img src="https://komarev.com/ghpvc/?username=muhammadali382&label=Profile+Views&color=8B5CF6&style=flat-square" alt="Profile Views" /></a>
   <a href="https://github.com/muhammadali382?tab=achievements"><img src="https://img.shields.io/badge/Achievement-Pull_Shark-F59E0B?style=flat-square&labelColor=0F172A" alt="Pull Shark Achievement" /></a>
-  <a href="https://addons.mozilla.org/firefox/addon/hackersync/"><img src="./assets/hackersync.svg" alt="HackerSync on Firefox Add-ons" width="156" height="20" /></a>
 </p>
-
-<!-- Section Navigation -->
-<p>
-  <a href="#architecture--specialization">Specialization</a> &nbsp;&middot;&nbsp;
-  <a href="#technical-ecosystem">Tech Ecosystem</a> &nbsp;&middot;&nbsp;
-  <a href="#engineering-analytics--telemetry">Analytics</a> &nbsp;&middot;&nbsp;
-  <a href="#contribution-pathway">Contribution Snake</a> &nbsp;&middot;&nbsp;
-  <a href="#3d-contribution-skyline">3D Skyline</a>
-</p>
-
-</div>
-
----
-
-<a name="architecture--specialization"></a>
-
-## 🏛️ Architecture & Specialization
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,100:06B6D4&height=3" width="100%" alt="" />
-      <h3>🤖 Agentic AI &amp; Intelligent Automation</h3>
-      <p>
-        Architecting stateful, resilient multi-agent systems using <strong>LangGraph</strong> with persistent checkpointer memory (SQLite &amp; PostgreSQL), Human-in-the-Loop (HITL) approval gates, and multi-provider LLM routing across Groq, OpenAI, Anthropic, and Gemini. Comprehensive execution observability and evaluation configured with <strong>LangSmith</strong>.
-      </p>
-      <p>
-        Engineering modular <strong>FastMCP</strong> tool servers integrated via <code>langchain-mcp-adapters</code> with resilient primary and fallback routing. Deploying production-grade Corrective RAG (<strong>CRAG</strong>) and <strong>Self-RAG</strong> pipelines with <strong>ChromaDB</strong> and <strong>FAISS</strong>, orchestrated alongside automated, event-driven background workflows built in <strong>n8n</strong>.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:0EA5E9&height=3" width="100%" alt="" />
-      <h3>🌐 Web Applications (Next.js &amp; MERN)</h3>
-      <p>
-        Engineering high-performance, responsive web interfaces with <strong>Next.js 15</strong> (App Router, Server Actions), <strong>React 19</strong>, and <strong>TypeScript</strong>, styled with utility-first <strong>Tailwind CSS</strong>. Architected for optimal Core Web Vitals, seamless accessibility, and clean component-driven design systems.
-      </p>
-      <p>
-        Developing full-stack MERN solutions across <strong>MongoDB</strong>, <strong>Express.js</strong>, <strong>React</strong>, and <strong>Node.js</strong>. Building high-throughput asynchronous backend microservices in <strong>FastAPI</strong> with bidirectional <strong>WebSockets</strong> for real-time AI token streaming, low-latency client communication, and structured RESTful APIs.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:02569B,100:38BDF8&height=3" width="100%" alt="" />
-      <h3>📱 Mobile Engineering (Flutter &amp; Dart)</h3>
-      <p>
-        Crafting cross-platform native mobile applications in <strong>Flutter</strong> &amp; <strong>Dart</strong> for Android and iOS, featuring fluid 60fps animations, adaptive screen layouts, and robust reactive state management. Designed for intuitive user experiences, native responsiveness, and high device compatibility.
-      </p>
-      <p>
-        Implementing zero-trust client security models with <strong>Firebase Authentication</strong>, real-time data persistence via <strong>Cloud Firestore</strong>, and serverless Cloud Functions. Engineered with offline-first local caching, background sync mechanisms, and resilient network failover handling.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:EC4899&height=3" width="100%" alt="" />
-      <h3>☁️ Cloud Systems &amp; Database Architecture</h3>
-      <p>
-        Designing scalable cloud infrastructure and serverless deployments across <strong>AWS</strong>, <strong>Firebase</strong>, <strong>Vercel</strong>, and <strong>Render</strong>. Optimizing containerized microservice deployments with <strong>Docker</strong>, production Linux environments, and automated CI/CD continuous integration pipelines using <strong>GitHub Actions</strong>.
-      </p>
-      <p>
-        Structuring enterprise relational and document persistence using <strong>PostgreSQL</strong>, <strong>SQLite</strong> (agent checkpoints and conversation memory), and <strong>MongoDB</strong>. Implementing efficient schema indexing, connection pooling, automated database backups, and strict data-layer security policies.
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-<a name="technical-ecosystem"></a>
-
-## 🛠️ Technical Ecosystem
-
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="24%">Domain</th>
-      <th align="left">Verified Technologies &amp; Frameworks</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Core Languages</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-        <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Agentic AI &amp; LLMs</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-        <img src="https://img.shields.io/badge/LangSmith-000000?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith" />
-        <img src="https://img.shields.io/badge/FastMCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="FastMCP" />
-        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" alt="Groq" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-        <img src="https://img.shields.io/badge/Claude-D97706?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-        <img src="https://img.shields.io/badge/Gemini-8E75C2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-        <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>RAG &amp; Retrieval</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/ChromaDB-FF69B4?style=flat-square&logo=chroma&logoColor=white" alt="ChromaDB" />
-        <img src="https://img.shields.io/badge/FAISS-00599C?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
-        <img src="https://img.shields.io/badge/Sentence_Transformers-FFA000?style=flat-square&logo=huggingface&logoColor=black" alt="Sentence Transformers" />
-        <img src="https://img.shields.io/badge/CRAG-10B981?style=flat-square" alt="CRAG" />
-        <img src="https://img.shields.io/badge/Self--RAG-8B5CF6?style=flat-square" alt="Self-RAG" />
-        <img src="https://img.shields.io/badge/Tavily-0F172A?style=flat-square" alt="Tavily" />
-        <img src="https://img.shields.io/badge/DuckDuckGo-DE5833?style=flat-square&logo=duckduckgo&logoColor=white" alt="DuckDuckGo" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Frontend Systems</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
-        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Backend &amp; APIs</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
-        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Mobile Applications</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-        <img src="https://img.shields.io/badge/Firebase_Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Auth" />
-        <img src="https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Cloud Firestore" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Cloud &amp; Databases</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      </td>
-    </tr>
-    <tr>
-      <td><strong>DevOps, Tools &amp; Automation</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-        <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=astral&logoColor=white" alt="uv" />
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-        <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-<a name="engineering-analytics--telemetry"></a>
-
-## 📊 GitHub Analytics
 
 <img src="./assets/github-activity.svg" width="100%" alt="GitHub contributions, active days and busiest day over the past year, with daily activity for the last 30 days" />
 
@@ -211,7 +88,7 @@
 
 <a name="contribution-pathway"></a>
 
-## 🐍 Contribution Pathway
+## Contribution snake
 
 <p align="center">
   <picture>
@@ -225,7 +102,7 @@
 
 <a name="3d-contribution-skyline"></a>
 
-## 🏙️ 3D Contribution Skyline
+## 3D contribution skyline
 
 <p align="center">
   <picture>
@@ -235,8 +112,4 @@
   </picture>
 </p>
 
----
-
-<p align="center">
-  <sub>Architected with precision &bull; <a href="https://github.com/muhammadali382">Muhammad Ali</a> &bull; Lahore, Pakistan</sub>
-</p>
+<p align="center"><sub>Muhammad Ali · Lahore, Pakistan</sub></p>

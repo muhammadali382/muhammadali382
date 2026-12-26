@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 190" width="840" height="190">
+  <title>Muhammad Ali — Product Engineer</title>
+  <defs>
+    <linearGradient id="paper">
+      <stop stop-color="#f6faf9"/>
+      <stop offset="1" stop-color="#e6f5ee"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#86af9e" opacity=".45"/>
+    </pattern>
+    <g id="cube">
+      <path d="M0 -10 18 0 0 10 -18 0Z" fill="currentColor"/>
+      <path d="M-18 0 0 10V30L-18 20Z" fill="currentColor"/>
+      <path d="M18 0 0 10V30L18 20Z" fill="currentColor"/>
+      <path d="M-18 0 0 10V30L-18 20Z" fill="#003e39" opacity=".18"/>
+      <path d="M18 0 0 10V30L18 20Z" fill="#003e39" opacity=".42"/>
+    </g>
+    <g id="pair">
+      <use xlink:href="#cube"/>
+      <use xlink:href="#cube" y="-21"/>
+    </g>
+    <g id="tower">
+      <use xlink:href="#pair"/>
+      <use xlink:href="#pair" y="-42"/>
+    </g>
+  </defs>
+  <rect width="840" height="190" rx="16" fill="url(#paper)"/>
+  <rect x="430" width="410" height="190" rx="16" fill="url(#dots)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="34" y="90" font-size="55" font-weight="700" letter-spacing="-2" fill="#102820">Muhammad Ali</text>
+    <text x="37" y="133" font-size="33" font-weight="500" fill="#087456">Product Engineer</text>
+  </g>
+  <g transform="translate(659 106)">
+    <use xlink:href="#cube" x="-120" y="-22" color="#c1edda"/>
+    <use xlink:href="#pair" x="-80" y="-22" color="#64d5a6"/>
+    <use xlink:href="#pair" x="-40" y="-22" color="#a6f2c7"/>
+    <use xlink:href="#tower" y="-22" color="#27bd86"/>
+    <use xlink:href="#pair" x="40" y="-22" color="#60dfa8"/>
+    <use xlink:href="#cube" x="80" y="-22" color="#b0ebcf"/>
+    <use xlink:href="#cube" x="-100" y="-11" color="#87eab9"/>
+    <use xlink:href="#pair" x="-60" y="-11" color="#17a77c"/>
+    <use xlink:href="#tower" x="-20" y="-11" color="#78e7b3"/>
+    <use xlink:href="#pair" x="20" y="-11" color="#0a956f"/>
+    <use xlink:href="#tower" x="60" y="-11" color="#11986d"/>
+    <use xlink:href="#pair" x="100" y="-11" color="#93e3c4"/>
+    <use xlink:href="#cube" x="-80" color="#c0f3d6"/>
+    <use xlink:href="#pair" x="-40" color="#39c78c"/>
+    <use xlink:href="#pair" color="#a6f4cd"/>
+    <use xlink:href="#tower" x="40" color="#43d59b"/>
+    <use xlink:href="#pair" x="80" color="#54cb93"/>
+    <use xlink:href="#cube" x="120" color="#bcecd4"/>
+    <use xlink:href="#cube" x="-60" y="11" color="#8adfb6"/>
+    <use xlink:href="#pair" x="-20" y="11" color="#11ac7d"/>
+    <use xlink:href="#pair" x="20" y="11" color="#60dba5"/>
+    <use xlink:href="#cube" x="60" y="11" color="#8be1ba"/>
+    <use xlink:href="#cube" x="100" y="11" color="#5ad09a"/>
+    <use xlink:href="#cube" x="-40" y="22" color="#c0efd9"/>
+    <use xlink:href="#cube" y="22" color="#63d69f"/>
+    <use xlink:href="#pair" x="40" y="22" color="#13b184"/>
+    <use xlink:href="#cube" x="80" y="22" color="#abedc8"/>
+    <use xlink:href="#cube" x="20" y="33" color="#9eeac8"/>
+    <use xlink:href="#cube" x="-140" y="11" color="#a8ebcc"/>
+    <use xlink:href="#cube" x="140" y="-33" color="#89d9b6"/>
+  </g>
+</svg>
