@@ -9,47 +9,23 @@
 
 <!-- Animated Gradient Motion Tagline -->
 <p align="center">
-  <a href="https://github.com/muhammadali382">
-    <img src="https://raw.githubusercontent.com/muhammadali382/muhammadali382/main/assets/typing-gradient.svg" alt="Muhammad Ali - Agentic AI Engineering &amp; Systems Architecture" />
-  </a>
+  <a href="https://github.com/muhammadali382"><img src="https://raw.githubusercontent.com/muhammadali382/muhammadali382/main/assets/typing-gradient.svg" alt="Muhammad Ali - Agentic AI Engineering &amp; Systems Architecture" /></a>
 </p>
 
 <!-- Primary Contact Badges with Official Brand Colors -->
 <p>
-  <a href="https://github.com/muhammadali382">
-    <img src="https://img.shields.io/badge/GitHub-muhammadali382-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/muhammadali38/">
-    <img src="https://img.shields.io/badge/LinkedIn-muhammadali38-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:muhammadali.aiml92@gmail.com">
-    <img src="https://img.shields.io/badge/Email-muhammadali.aiml92-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/m_ali.076/">
-    <img src="https://img.shields.io/badge/Instagram-m__ali.076-E4405F?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram" />
-  </a>
+  <a href="https://github.com/muhammadali382"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/muhammadali38/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:muhammadali.aiml92@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
+  <a href="https://www.instagram.com/m_ali.076/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram" /></a>
 </p>
 
-<!-- Profile Metrics & Live Demo Badges -->
+<!-- Profile metrics and HackerSync -->
 <p>
-  <a href="https://github.com/muhammadali382?tab=followers">
-    <img src="https://img.shields.io/github/followers/muhammadali382?label=Followers&style=flat-square&color=10B981&labelColor=0F172A" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/muhammadali382">
-    <img src="https://komarev.com/ghpvc/?username=muhammadali382&label=Profile+Views&color=8B5CF6&style=flat-square" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/muhammadali382?tab=achievements">
-    <img src="https://img.shields.io/badge/Achievement-Pull_Shark-F59E0B?style=flat-square&labelColor=0F172A" alt="Pull Shark Achievement" />
-  </a>
-  <a href="https://tabeeb-care.vercel.app">
-    <img src="https://img.shields.io/badge/Live-TabeebCare-10B981?style=flat-square&logo=vercel&logoColor=white&labelColor=0F172A" alt="TabeebCare Live Demo" />
-  </a>
-  <a href="https://neural-debate-1.onrender.com">
-    <img src="https://img.shields.io/badge/Live-Neural_Debate-8B5CF6?style=flat-square&logo=render&logoColor=white&labelColor=0F172A" alt="Neural Debate Live Demo" />
-  </a>
+  <a href="https://github.com/muhammadali382?tab=followers"><img src="https://img.shields.io/github/followers/muhammadali382?label=Followers&style=flat-square&color=10B981&labelColor=0F172A" alt="GitHub Followers" /></a>
+  <a href="https://github.com/muhammadali382"><img src="https://komarev.com/ghpvc/?username=muhammadali382&label=Profile+Views&color=8B5CF6&style=flat-square" alt="Profile Views" /></a>
+  <a href="https://github.com/muhammadali382?tab=achievements"><img src="https://img.shields.io/badge/Achievement-Pull_Shark-F59E0B?style=flat-square&labelColor=0F172A" alt="Pull Shark Achievement" /></a>
+  <a href="https://addons.mozilla.org/firefox/addon/hackersync/"><img src="./assets/hackersync.svg" alt="HackerSync on Firefox Add-ons" width="156" height="20" /></a>
 </p>
 
 <!-- Section Navigation -->
@@ -64,6 +40,8 @@
 </div>
 
 ---
+
+<a name="architecture--specialization"></a>
 
 ## 🏛️ Architecture & Specialization
 
@@ -115,6 +93,8 @@
 </table>
 
 ---
+
+<a name="technical-ecosystem"></a>
 
 ## 🛠️ Technical Ecosystem
 
@@ -222,6 +202,8 @@
 
 ---
 
+<a name="engineering-analytics--telemetry"></a>
+
 ## 📊 Engineering Analytics & Telemetry
 
 <div align="center">
@@ -265,6 +247,8 @@
 
 ---
 
+<a name="contribution-pathway"></a>
+
 ## 🐍 Contribution Pathway
 
 <p align="center">
@@ -276,6 +260,8 @@
 </p>
 
 ---
+
+<a name="3d-contribution-skyline"></a>
 
 ## 🏙️ 3D Contribution Skyline
 
