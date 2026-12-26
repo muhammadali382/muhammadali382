@@ -75,40 +75,39 @@ def panel(title, height):
 
 
 def activity_chart(days):
-    svg = panel("GitHub activity", 318)
-    text(svg, 614, 38, "Last 365 days", 15, "#526379", anchor="end")
+    svg = panel("Contributions", 236)
+    text(svg, 614, 38, "Last 365 days", 16, "#526379", anchor="end")
     counts = [count for _, count in days]
-    for x, label, value in [(112, "Contributions", sum(counts)), (320, "Active days", sum(c > 0 for c in counts)),
-                            (528, "Best day", max(counts))]:
-        text(svg, x, 89, f"{value:,}", 34, weight=700, anchor="middle")
-        text(svg, x, 114, label, 16, "#45566d", anchor="middle")
-    for x in (216, 424):
-        element(svg, "path", d=f"M{x} 62v54", stroke="#d9e2ec")
+    metrics = [
+        (26, "Total", sum(counts)),
+        (230, "Active days", sum(count > 0 for count in counts)),
+        (434, "Best day", max(counts)),
+    ]
+    for x, label, value in metrics:
+        text(svg, x, 78, f"{value:,}", 26, weight=700)
+        text(svg, x, 100, label, 16, "#45566d")
     recent = days[-30:]
-    text(svg, 26, 158, "Daily contributions", 17, weight=700)
-    text(svg, 614, 158, f"{sum(counts[-30:])} in 30 days", 16, "#526379", anchor="end")
-    peak = max(1, max(counts[-30:]))
-    for y in (200, 235, 270):
-        element(svg, "path", d=f"M26 {y}H614", stroke="#e6edf3")
+    recent_counts = counts[-30:]
+    text(svg, 26, 135, f"{sum(recent_counts):,} contributions in the last 30 days", 16, "#45566d")
+    peak = max(1, max(recent_counts))
+    element(svg, "path", d="M26 193H614", stroke="#e6edf3")
     for i, (day, count) in enumerate(recent):
         x = 30 + i * 19.9
-        height = 70 * count / peak
-        bar = element(svg, "rect", x=round(x, 1), y=round(270-max(height, 3), 1),
+        height = 45 * count / peak
+        bar = element(svg, "rect", x=round(x, 1), y=round(193 - max(height, 3), 1),
                       width=13, height=round(max(height, 3), 1), rx=3,
                       fill="#0a946e" if count else "#dbe4eb")
         element(bar, "title").text = f"{day}: {count}"
-        if count == peak and i == counts[-30:].index(peak):
-            text(svg, x + 6, 194, count, 14, "#087359", 700, "middle")
         if i in (0, 7, 14, 21, 29):
             label_x = min(589, max(51, x + 6))
-            text(svg, label_x, 297, day.strftime("%b %d"), 15, "#526379", anchor="middle")
+            text(svg, label_x, 218, day.strftime("%b %d"), 15, "#526379", anchor="middle")
     return svg
 
 
 def language_chart(totals):
     top = totals.most_common(8)
     rows = (len(top)+1)//2
-    svg = panel("Most used languages", 96 + rows*35)
+    svg = panel("Most used languages", 82 + rows * 29)
     text(svg, 614, 38, "By code size", 15, "#526379", anchor="end")
     x = 26
     for i, (name, size) in enumerate(totals.most_common()):
@@ -119,7 +118,7 @@ def language_chart(totals):
         x += width
         if i < len(top):
             left = 32 + (i // rows)*303
-            y = 106 + (i % rows)*35
+            y = 96 + (i % rows) * 29
             element(svg, "circle", cx=left, cy=y-5, r=6, fill=color)
             text(svg, left+16, y, name, 17)
             text(svg, left+272, y, f"{share:.2%}", 16, "#45566d", anchor="end")
