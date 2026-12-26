@@ -5,9 +5,9 @@
 <p align="center">Agentic AI &nbsp; · &nbsp; Full-stack development &nbsp; · &nbsp; Automation</p>
 
 <p align="center">
-  <a href="mailto:muhammadali.aiml92@gmail.com"><img align="center" src="./assets/google-gmail.svg" width="21" alt="" />&nbsp; Email</a> &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/muhammadali38/"><img align="center" src="./assets/linkedin-icon.svg" width="20" alt="" />&nbsp; LinkedIn</a> &nbsp;&nbsp;
-  <a href="https://www.instagram.com/m_ali.076/"><img align="center" src="./assets/instagram-icon.svg" width="20" alt="" />&nbsp; Instagram</a>
+  <a href="mailto:muhammadali.aiml92@gmail.com"><img src="./assets/contact-email.svg" width="32%" height="44" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/muhammadali38/"><img src="./assets/contact-linkedin.svg" width="32%" height="44" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/m_ali.076/"><img src="./assets/contact-instagram.svg" width="32%" height="44" alt="Instagram" /></a>
 </p>
 
 > *The more I learn about computation, the more curious I become about its limits.*
@@ -206,18 +206,15 @@ Automatically save accepted HackerRank solutions to GitHub, one folder per probl
   </picture>
 </p>
 
-
 ---
 
 <p align="center">
-  <strong>Muhammad Ali</strong> · Product Engineer<br/>
-  <sub>Lahore, Pakistan</sub>
+  <a href="mailto:muhammadali.aiml92@gmail.com"><img src="./assets/contact-email.svg" width="32%" height="44" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/muhammadali38/"><img src="./assets/contact-linkedin.svg" width="32%" height="44" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/m_ali.076/"><img src="./assets/contact-instagram.svg" width="32%" height="44" alt="Instagram" /></a>
 </p>
 
-<p align="center">
-  <a href="mailto:muhammadali.aiml92@gmail.com"><img align="center" src="./assets/google-gmail.svg" width="21" alt="" />&nbsp; Email</a> &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/muhammadali38/"><img align="center" src="./assets/linkedin-icon.svg" width="20" alt="" />&nbsp; LinkedIn</a> &nbsp;&nbsp;
-  <a href="https://www.instagram.com/m_ali.076/"><img align="center" src="./assets/instagram-icon.svg" width="20" alt="" />&nbsp; Instagram</a>
+<p>
+  <a href="#top"><img align="right" src="./assets/back-to-top.svg" width="96" height="24" alt="Back to top" /></a>
+  <strong>Muhammad Ali</strong>
 </p>
-
-<p align="center"><a href="#top">↑ Back to top</a></p>

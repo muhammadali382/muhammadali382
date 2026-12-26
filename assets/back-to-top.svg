@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 24">
+  <title>Back to top</title>
+  <style>text { fill: #0969da } @media (prefers-color-scheme: dark) { text { fill: #58a6ff } }</style>
+  <text x="95" y="17" text-anchor="end" font-family="Arial, sans-serif" font-size="15">↑ Back to top</text>
+</svg>
