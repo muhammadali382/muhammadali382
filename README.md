@@ -176,9 +176,9 @@ Automatically save accepted HackerRank solutions to GitHub, one folder per probl
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?card_width=720&user=muhammadali382&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=F0F6FC&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=8">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?card_width=720&user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=087957&sideNums=2563EB&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8">
-    <img src="https://streak-stats.demolab.com/?card_width=720&user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=087957&sideNums=2563EB&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="100%" alt="Contribution Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?card_width=720&user=muhammadali382&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=10B981&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=8">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?card_width=720&user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=087957&sideNums=087957&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8">
+    <img src="https://streak-stats.demolab.com/?card_width=720&user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=087957&sideNums=087957&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="100%" alt="Contribution Streak" />
   </picture>
 </p>
 
