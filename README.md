@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>Muhammad Ali</h1>
-<p><strong>Product Engineer</strong></p>
+<h3>Product Engineer</h3>
 
 <!-- Primary Contact Badges with Official Brand Colors -->
 <p>
