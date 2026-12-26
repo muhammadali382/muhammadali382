@@ -91,25 +91,25 @@ def panel(title, height, caption):
 
 
 def activity_chart(days):
-    svg = panel("Contributions", 284, "Last 365 days")
+    svg = panel("GitHub activity", 284, "Last 365 days")
     counts = [count for _, count in days]
     metrics = [
-        ("Total", sum(counts), "#1d55b8", "#eff6ff"),
-        ("Active days", sum(count > 0 for count in counts), "#087957", "#e7f8f1"),
-        ("Best day", max(counts), "#7140b3", "#f5efff"),
+        ("Contributions", sum(counts)),
+        ("Active days", sum(count > 0 for count in counts)),
+        ("Best day", max(counts)),
     ]
-    for i, (label, value, color, background) in enumerate(metrics):
-        x = 22 + i * 229
-        element(svg, "rect", x=x, y=54, width=218, height=50, rx=7, fill=background)
-        text(svg, x + 12, 85, label, LABEL_SIZE, color, 600)
-        text(svg, x + 205, 87, f"{value:,}", VALUE_SIZE, color, 700, "end")
+    for i, (label, value) in enumerate(metrics):
+        x = 120 + i * 240
+        text(svg, x, 76, f"{value:,}", VALUE_SIZE, weight=700, anchor="middle")
+        text(svg, x, 100, label, LABEL_SIZE, "#45566d", anchor="middle")
+    for x in (240, 480):
+        element(svg, "path", d=f"M{x} 54v49", stroke="#d9e2ec")
 
     recent = days[-30:]
     recent_counts = counts[-30:]
-    text(svg, 22, 136, f"{sum(recent_counts):,} contributions in the last 30 days", LABEL_SIZE, "#45566d")
+    text(svg, 22, 136, "Daily contributions", TITLE_SIZE, weight=600)
+    text(svg, 698, 136, f"{sum(recent_counts):,} in 30 days", CAPTION_SIZE, "#526379", anchor="end")
     peak = max(recent_counts)
-    if peak:
-        text(svg, 698, 136, f"Peak: {peak:,}", CAPTION_SIZE, "#087957", 600, "end")
     baseline = 239
     plot_height = 88
     for y in (baseline - plot_height, baseline - plot_height // 2):

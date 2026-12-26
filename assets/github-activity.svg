@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
-  <title>Contributions</title>
+  <title>GitHub activity</title>
   <style>
       @media (max-width: 520px) {
         text[font-size="19"] { font-size: 23px }
@@ -9,19 +9,18 @@
       }
     </style>
   <rect x="1" y="1" width="718" height="282" rx="14" fill="white" stroke="#d9e2ec" />
-  <text x="22" y="36" fill="#172337" font-size="19" font-weight="600" text-anchor="start">Contributions</text>
+  <text x="22" y="36" fill="#172337" font-size="19" font-weight="600" text-anchor="start">GitHub activity</text>
   <text x="698" y="36" fill="#526379" font-size="14" font-weight="400" text-anchor="end">Last 365 days</text>
-  <rect x="22" y="54" width="218" height="50" rx="7" fill="#eff6ff" />
-  <text x="34" y="85" fill="#1d55b8" font-size="16" font-weight="600" text-anchor="start">Total</text>
-  <text x="227" y="87" fill="#1d55b8" font-size="23" font-weight="700" text-anchor="end">488</text>
-  <rect x="251" y="54" width="218" height="50" rx="7" fill="#e7f8f1" />
-  <text x="263" y="85" fill="#087957" font-size="16" font-weight="600" text-anchor="start">Active days</text>
-  <text x="456" y="87" fill="#087957" font-size="23" font-weight="700" text-anchor="end">59</text>
-  <rect x="480" y="54" width="218" height="50" rx="7" fill="#f5efff" />
-  <text x="492" y="85" fill="#7140b3" font-size="16" font-weight="600" text-anchor="start">Best day</text>
-  <text x="685" y="87" fill="#7140b3" font-size="23" font-weight="700" text-anchor="end">63</text>
-  <text x="22" y="136" fill="#45566d" font-size="16" font-weight="400" text-anchor="start">123 contributions in the last 30 days</text>
-  <text x="698" y="136" fill="#087957" font-size="14" font-weight="600" text-anchor="end">Peak: 55</text>
+  <text x="120" y="76" fill="#172337" font-size="23" font-weight="700" text-anchor="middle">488</text>
+  <text x="120" y="100" fill="#45566d" font-size="16" font-weight="400" text-anchor="middle">Contributions</text>
+  <text x="360" y="76" fill="#172337" font-size="23" font-weight="700" text-anchor="middle">59</text>
+  <text x="360" y="100" fill="#45566d" font-size="16" font-weight="400" text-anchor="middle">Active days</text>
+  <text x="600" y="76" fill="#172337" font-size="23" font-weight="700" text-anchor="middle">63</text>
+  <text x="600" y="100" fill="#45566d" font-size="16" font-weight="400" text-anchor="middle">Best day</text>
+  <path d="M240 54v49" stroke="#d9e2ec" />
+  <path d="M480 54v49" stroke="#d9e2ec" />
+  <text x="22" y="136" fill="#172337" font-size="19" font-weight="600" text-anchor="start">Daily contributions</text>
+  <text x="698" y="136" fill="#526379" font-size="14" font-weight="400" text-anchor="end">123 in 30 days</text>
   <path d="M22 151H698" stroke="#e4ebf2" stroke-dasharray="4 4" />
   <path d="M22 195H698" stroke="#e4ebf2" stroke-dasharray="4 4" />
   <rect x="22.0" y="231.0" width="15" height="8.0" rx="3" fill="#07966d">

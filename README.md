@@ -161,7 +161,7 @@ Automatically save accepted HackerRank solutions to GitHub, one folder per probl
 
 <a name="engineering-analytics--telemetry"></a>
 
-## GitHub activity
+<a name="github-activity"></a>
 
 <p align="center">
   <a href="https://github.com/muhammadali382?tab=followers"><img src="https://img.shields.io/github/followers/muhammadali382?label=Followers&style=flat-square&color=2563eb" alt="Followers" /></a>
