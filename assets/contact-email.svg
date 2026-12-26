@@ -30,6 +30,6 @@
       <path fill="url(#b)" d="M39.226 30.456c-8.033-6.752-20.018-5.714-26.77 2.319-6.752 8.032-5.714 20.017 2.319 26.77l76.078 63.949a8 8 0 0 0 10.295 0l76.078-63.95c8.032-6.752 9.07-18.737 2.318-26.77-6.752-8.032-18.737-9.07-26.769-2.318L96 78.18z"></path>
     </g>
     </svg>
-    <text x="50" y="27.5" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#942e23">Email</text>
+    <text x="50" y="27.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#942e23">Email</text>
   </svg>
 </svg>
