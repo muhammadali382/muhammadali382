@@ -85,13 +85,13 @@ def panel(title, height, caption):
       }}
     """
     element(svg, "rect", x=1, y=1, width=718, height=height-2, rx=14, fill="white", stroke="#d9e2ec")
-    text(svg, 22, 31, title, TITLE_SIZE, weight=600)
-    text(svg, 698, 31, caption, CAPTION_SIZE, "#526379", anchor="end")
+    text(svg, 22, 36, title, TITLE_SIZE, weight=600)
+    text(svg, 698, 36, caption, CAPTION_SIZE, "#526379", anchor="end")
     return svg
 
 
 def activity_chart(days):
-    svg = panel("Contributions", 198, "Last 365 days")
+    svg = panel("Contributions", 284, "Last 365 days")
     counts = [count for _, count in days]
     metrics = [
         ("Total", sum(counts), "#1d55b8", "#eff6ff"),
@@ -100,44 +100,53 @@ def activity_chart(days):
     ]
     for i, (label, value, color, background) in enumerate(metrics):
         x = 22 + i * 229
-        element(svg, "rect", x=x, y=45, width=218, height=44, rx=7, fill=background)
-        text(svg, x + 12, 73, label, LABEL_SIZE, color, 600)
-        text(svg, x + 205, 75, f"{value:,}", VALUE_SIZE, color, 700, "end")
+        element(svg, "rect", x=x, y=54, width=218, height=50, rx=7, fill=background)
+        text(svg, x + 12, 85, label, LABEL_SIZE, color, 600)
+        text(svg, x + 205, 87, f"{value:,}", VALUE_SIZE, color, 700, "end")
 
     recent = days[-30:]
     recent_counts = counts[-30:]
-    text(svg, 22, 114, f"{sum(recent_counts):,} contributions in the last 30 days", LABEL_SIZE, "#45566d")
-    peak = max(1, max(recent_counts))
+    text(svg, 22, 136, f"{sum(recent_counts):,} contributions in the last 30 days", LABEL_SIZE, "#45566d")
+    peak = max(recent_counts)
+    if peak:
+        text(svg, 698, 136, f"Peak: {peak:,}", CAPTION_SIZE, "#087957", 600, "end")
+    baseline = 239
+    plot_height = 88
+    for y in (baseline - plot_height, baseline - plot_height // 2):
+        element(svg, "path", d=f"M22 {y}H698", stroke="#e4ebf2", stroke_dasharray="4 4")
     for i, (day, count) in enumerate(recent):
         x = 22 + i * 22.8
-        height = max(3, 43 * count / peak)
-        bar = element(svg, "rect", x=round(x, 1), y=round(166 - height, 1),
+        height = max(5, plot_height * count / peak) if count else 3
+        bar = element(svg, "rect", x=round(x, 1), y=round(baseline - height, 1),
                       width=15, height=round(height, 1), rx=3,
                       fill="#07966d" if count else "#dbe4eb")
         element(bar, "title").text = f"{day}: {count}"
         if i in (0, 7, 14, 21, 29):
             label_x = min(672, max(48, x + 7))
-            text(svg, label_x, 186, day.strftime("%b %d"), CAPTION_SIZE, "#526379", anchor="middle")
+            text(svg, label_x, 264, day.strftime("%b %d"), CAPTION_SIZE, "#526379", anchor="middle")
     return svg
 
 
 def language_chart(totals):
     top = totals.most_common(8)
-    rows = (len(top)+1)//2
-    svg = panel("Most used languages", 66 + rows * 25, "By code size")
+    rows = (len(top) + 1) // 2
+    row_height = 33
+    svg = panel("Most used languages", 104 + rows * row_height, "By code size")
+    if rows > 1:
+        element(svg, "path", d=f"M360 90v{rows * row_height - 8}", stroke="#e4ebf2")
     x = 22
     for i, (name, size) in enumerate(totals.most_common()):
         share = size / totals.total()
         color = COLORS.get(name, "#64748b")
         width = 676 * share
-        element(svg, "rect", x=round(x, 2), y=46, width=round(width, 2), height=12, fill=color)
+        element(svg, "rect", x=round(x, 2), y=56, width=round(width, 2), height=14, fill=color)
         x += width
         if i < len(top):
-            left = 28 + (i // rows)*350
-            y = 81 + (i % rows) * 25
+            left = 28 + (i // rows) * 360
+            y = 110 + (i % rows) * row_height
             element(svg, "circle", cx=left, cy=y-5, r=6, fill=color)
-            text(svg, left+16, y, name)
-            text(svg, left+320, y, f"{share:.2%}", LABEL_SIZE, "#45566d", anchor="end")
+            text(svg, left + 16, y, name)
+            text(svg, left + 310, y, f"{share:.2%}", LABEL_SIZE, "#45566d", anchor="end")
     return svg
 
 
@@ -152,7 +161,7 @@ def streak_period(streak):
 
 
 def streak_chart(data):
-    svg = panel("Contribution streaks", 143, "All time")
+    svg = panel("Contribution streaks", 170, "All time")
     first = date.fromisoformat(data["firstContribution"])
     current = data["currentStreak"]
     longest = data["longestStreak"]
@@ -163,11 +172,11 @@ def streak_chart(data):
     ]
     for i, (label, value, period) in enumerate(metrics):
         x = 120 + i * 240
-        text(svg, x, 73, f"{value:,}", VALUE_SIZE, "#087957", 700, "middle")
-        text(svg, x, 98, label, LABEL_SIZE, "#45566d", 600, "middle")
-        text(svg, x, 123, period, CAPTION_SIZE, "#526379", anchor="middle")
+        text(svg, x, 84, f"{value:,}", VALUE_SIZE, "#087957", 700, "middle")
+        text(svg, x, 114, label, LABEL_SIZE, "#45566d", 600, "middle")
+        text(svg, x, 142, period, CAPTION_SIZE, "#526379", anchor="middle")
     for x in (240, 480):
-        element(svg, "path", d=f"M{x} 52v72", stroke="#d9e2ec")
+        element(svg, "path", d=f"M{x} 61v84", stroke="#d9e2ec")
     return svg
 
 
