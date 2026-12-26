@@ -28,38 +28,120 @@
 
 <a name="technical-ecosystem"></a>
 
-## Tools I use
+## Tech stack
 
-<p>I use TypeScript for extensions and web apps, Python for AI agents and APIs, and Flutter for mobile apps.</p>
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="32" height="32" alt="React" title="React" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" title="Next.js" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" title="Node.js" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" width="32" height="32" alt="FastAPI" title="FastAPI" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" width="32" height="32" alt="Flutter" title="Flutter" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/firebase/firebase-original.svg" width="32" height="32" alt="Firebase" title="Firebase" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker" />
-</p>
-
-<details>
-<summary>More tools and frameworks</summary>
-
-- **Languages** — Python, TypeScript, JavaScript, Dart, SQL, HTML and CSS
-- **AI agents** — LangGraph, LangChain, LangSmith, FastMCP, Pydantic and n8n
-- **Models and providers** — OpenAI, Claude, Gemini, Groq and Hugging Face
-- **Retrieval** — ChromaDB, FAISS, Sentence Transformers, CRAG, Self-RAG, Tavily and DuckDuckGo
-- **Web** — Next.js, React, Tailwind CSS, Vite, Bootstrap and Streamlit
-- **APIs** — FastAPI, WebSockets, Node.js and Express
-- **Mobile** — Flutter, Firebase Authentication and Cloud Firestore
-- **Data** — PostgreSQL, SQLite and MongoDB
-- **Deployment** — AWS, Docker, GitHub Actions, Vercel and Render
-- **Development** — Git, Linux, uv and Jupyter
-
-</details>
+<table>
+  <thead>
+    <tr><th align="left">Domain</th><th align="left">Tools and frameworks</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Code</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="21" alt="Python" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="21" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="21" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" height="21" alt="Dart" />
+        <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" height="21" alt="SQL" />
+        <img src="https://img.shields.io/badge/HTML5-B93817?style=flat-square&logo=html5&logoColor=white" height="21" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" height="21" alt="CSS3" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>AI&nbsp;agents</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" height="21" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" height="21" alt="LangChain" />
+        <img src="https://img.shields.io/badge/LangSmith-000000?style=flat-square&logo=langchain&logoColor=white" height="21" alt="LangSmith" />
+        <img src="https://img.shields.io/badge/FastMCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" height="21" alt="FastMCP" />
+        <img src="https://img.shields.io/badge/Pydantic-C42050?style=flat-square&logo=pydantic&logoColor=white" height="21" alt="Pydantic" />
+        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" height="21" alt="n8n" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Models</strong></td>
+      <td>
+        <img src="./assets/badges/openai.svg" height="21" alt="OpenAI" />
+        <img src="https://img.shields.io/badge/Claude-AF500D?style=flat-square&logo=claude&logoColor=white" height="21" alt="Claude" />
+        <img src="https://img.shields.io/badge/Gemini-6555BC?style=flat-square&logo=googlegemini&logoColor=white" height="21" alt="Gemini" />
+        <img src="./assets/badges/groq.svg" height="21" alt="Groq" />
+        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="21" alt="Hugging Face" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>RAG</strong></td>
+      <td>
+        <img src="./assets/badges/chroma.svg" height="21" alt="ChromaDB" />
+        <img src="https://img.shields.io/badge/FAISS-00599C?style=flat-square&logo=meta&logoColor=white" height="21" alt="FAISS" />
+        <img src="https://img.shields.io/badge/Sentence_Transformers-FFA000?style=flat-square&logo=huggingface&logoColor=black" height="21" alt="Sentence Transformers" />
+        <img src="https://img.shields.io/badge/CRAG-087954?style=flat-square" height="21" alt="CRAG" />
+        <img src="https://img.shields.io/badge/Self--RAG-6842B6?style=flat-square" height="21" alt="Self-RAG" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Search</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Tavily-0F172A?style=flat-square" height="21" alt="Tavily" />
+        <img src="https://img.shields.io/badge/DuckDuckGo-DE5833?style=flat-square&logo=duckduckgo&logoColor=white" height="21" alt="DuckDuckGo" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Frontend</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" height="21" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" height="21" alt="React" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-087993?style=flat-square&logo=tailwindcss&logoColor=white" height="21" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Vite-5351B5?style=flat-square&logo=vite&logoColor=white" height="21" alt="Vite" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" height="21" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/Streamlit-C93242?style=flat-square&logo=streamlit&logoColor=white" height="21" alt="Streamlit" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Backend</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/FastAPI-00756C?style=flat-square&logo=fastapi&logoColor=white" height="21" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" height="21" alt="WebSockets" />
+        <img src="https://img.shields.io/badge/Node.js-397734?style=flat-square&logo=nodedotjs&logoColor=white" height="21" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" height="21" alt="Express.js" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Mobile</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" height="21" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Firebase_Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" height="21" alt="Firebase Auth" />
+        <img src="https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" height="21" alt="Cloud Firestore" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Data</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="21" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="21" alt="SQLite" />
+        <img src="https://img.shields.io/badge/MongoDB-237744?style=flat-square&logo=mongodb&logoColor=white" height="21" alt="MongoDB" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Cloud</strong></td>
+      <td>
+        <img src="./assets/badges/aws.svg" height="21" alt="AWS" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="21" alt="Docker" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="21" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" height="21" alt="Vercel" />
+        <img src="https://img.shields.io/badge/Render-126D5B?style=flat-square&logo=render&logoColor=white" height="21" alt="Render" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Dev&nbsp;tools</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Git-BF3820?style=flat-square&logo=git&logoColor=white" height="21" alt="Git" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="21" alt="Linux" />
+        <img src="https://img.shields.io/badge/uv-8735BC?style=flat-square&logo=astral&logoColor=white" height="21" alt="uv" />
+        <img src="https://img.shields.io/badge/Jupyter-B94712?style=flat-square&logo=jupyter&logoColor=white" height="21" alt="Jupyter" />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <a name="engineering-analytics--telemetry"></a>
 
@@ -69,33 +151,34 @@
 
 <p align="center"><img src="./assets/languages.svg" width="600" alt="Most used languages by code size in public repositories, excluding forks" /></p>
 
-<details>
-<summary>Contribution streak, snake and 3D skyline</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=muhammadali382&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=F0F6FC&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=8">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8">
-  <img src="https://streak-stats.demolab.com/?user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="560" alt="Contribution Streak" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=muhammadali382&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=F0F6FC&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=8">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8">
+    <img src="https://streak-stats.demolab.com/?user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="600" alt="Contribution Streak" />
+  </picture>
+</p>
 
 <a name="contribution-pathway"></a>
+
+### Contribution snake
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammadali382/muhammadali382/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammadali382/muhammadali382/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/muhammadali382/muhammadali382/output/github-snake.svg" width="100%" alt="Contribution Snake" />
+    <img src="https://raw.githubusercontent.com/muhammadali382/muhammadali382/output/github-snake.svg" width="720" alt="Contribution Snake" />
   </picture>
 </p>
 
 <a name="3d-contribution-skyline"></a>
 
+### 3D contribution skyline
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img src="./profile-3d-contrib/profile-green-animate.svg" width="600" alt="3D Contribution Skyline" />
+    <img src="./profile-3d-contrib/profile-green-animate.svg" width="720" alt="3D Contribution Skyline" />
   </picture>
 </p>
-
-</details>
