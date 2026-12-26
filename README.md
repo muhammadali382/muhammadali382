@@ -195,46 +195,17 @@
 
 <a name="engineering-analytics--telemetry"></a>
 
-## 📊 Engineering Analytics & Telemetry
+## 📊 GitHub Analytics
 
-<div align="center">
+<img src="./assets/github-activity.svg" width="100%" alt="GitHub contributions, active days and busiest day over the past year, with daily activity for the last 30 days" />
 
-<table>
-  <tr>
-    <td align="center" width="52%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=muhammadali382&show_icons=true&hide_rank=true&title_color=10B981&icon_color=10B981&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=8&cache_seconds=1800">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=muhammadali382&show_icons=true&hide_rank=true&title_color=059669&icon_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800">
-        <img src="https://github-readme-stats.vercel.app/api?username=muhammadali382&show_icons=true&hide_rank=true&title_color=059669&icon_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800" height="185" alt="GitHub Stats" />
-      </picture>
-    </td>
-    <td align="center" width="48%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadali382&layout=compact&langs_count=8&title_color=10B981&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=8&cache_seconds=1800">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadali382&layout=compact&langs_count=8&title_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadali382&layout=compact&langs_count=8&title_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800" height="185" alt="Most Used Languages" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
-<br/>
+<img src="./assets/languages.svg" width="100%" alt="Most used languages by code size across public repositories, excluding forks" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=muhammadali382&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=F0F6FC&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=8">
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8">
-  <img src="https://streak-stats.demolab.com/?user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="80%" alt="Contribution Streak" />
+  <img src="https://streak-stats.demolab.com/?user=muhammadali382&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="100%" alt="Contribution Streak" />
 </picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=muhammadali382&bg_color=0D1117&color=F0F6FC&line=10B981&point=10B981&area=true&area_color=064E3B&hide_border=true&custom_title=Engineering%20Contribution%20Activity">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=muhammadali382&bg_color=FFFFFF&color=0F172A&line=10B981&point=10B981&area=true&area_color=D1FAE5&hide_border=true&custom_title=Engineering%20Contribution%20Activity">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadali382&bg_color=FFFFFF&color=0F172A&line=10B981&point=10B981&area=true&area_color=D1FAE5&hide_border=true&custom_title=Engineering%20Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
-</picture>
-
-</div>
 
 ---
 

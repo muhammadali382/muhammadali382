@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 318" font-family="Arial, sans-serif">
+  <title>GitHub activity</title>
+  <rect x="1" y="1" width="638" height="316" rx="14" fill="white" stroke="#d9e2ec" />
+  <text x="26" y="39" fill="#172337" font-size="21" font-weight="700" text-anchor="start">GitHub activity</text>
+  <text x="614" y="38" fill="#526379" font-size="15" font-weight="500" text-anchor="end">Last 365 days</text>
+  <text x="112" y="89" fill="#172337" font-size="34" font-weight="700" text-anchor="middle">488</text>
+  <text x="112" y="114" fill="#45566d" font-size="16" font-weight="500" text-anchor="middle">Contributions</text>
+  <text x="320" y="89" fill="#172337" font-size="34" font-weight="700" text-anchor="middle">59</text>
+  <text x="320" y="114" fill="#45566d" font-size="16" font-weight="500" text-anchor="middle">Active days</text>
+  <text x="528" y="89" fill="#172337" font-size="34" font-weight="700" text-anchor="middle">63</text>
+  <text x="528" y="114" fill="#45566d" font-size="16" font-weight="500" text-anchor="middle">Best day</text>
+  <path d="M216 62v54" stroke="#d9e2ec" />
+  <path d="M424 62v54" stroke="#d9e2ec" />
+  <text x="26" y="158" fill="#172337" font-size="17" font-weight="700" text-anchor="start">Daily contributions</text>
+  <text x="614" y="158" fill="#526379" font-size="16" font-weight="500" text-anchor="end">123 in 30 days</text>
+  <path d="M26 200H614" stroke="#e6edf3" />
+  <path d="M26 235H614" stroke="#e6edf3" />
+  <path d="M26 270H614" stroke="#e6edf3" />
+  <rect x="30.0" y="263.6" width="13" height="6.4" rx="3" fill="#0a946e">
+    <title>2026-11-27: 5</title>
+  </rect>
+  <text x="51" y="297" fill="#526379" font-size="15" font-weight="500" text-anchor="middle">Nov 27</text>
+  <rect x="49.9" y="267" width="13" height="3" rx="3" fill="#0a946e">
+    <title>2026-11-28: 2</title>
+  </rect>
+  <rect x="69.8" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-11-29: 0</title>
+  </rect>
+  <rect x="89.7" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-11-30: 0</title>
+  </rect>
+  <rect x="109.6" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-01: 0</title>
+  </rect>
+  <rect x="129.5" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-02: 0</title>
+  </rect>
+  <rect x="149.4" y="267" width="13" height="3" rx="3" fill="#0a946e">
+    <title>2026-12-03: 1</title>
+  </rect>
+  <rect x="169.3" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-04: 0</title>
+  </rect>
+  <text x="175.29999999999998" y="297" fill="#526379" font-size="15" font-weight="500" text-anchor="middle">Dec 04</text>
+  <rect x="189.2" y="257.3" width="13" height="12.7" rx="3" fill="#0a946e">
+    <title>2026-12-05: 10</title>
+  </rect>
+  <rect x="209.1" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-06: 0</title>
+  </rect>
+  <rect x="229.0" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-07: 0</title>
+  </rect>
+  <rect x="248.9" y="267" width="13" height="3" rx="3" fill="#0a946e">
+    <title>2026-12-08: 1</title>
+  </rect>
+  <rect x="268.8" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-09: 0</title>
+  </rect>
+  <rect x="288.7" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-10: 0</title>
+  </rect>
+  <rect x="308.6" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-11: 0</title>
+  </rect>
+  <text x="314.59999999999997" y="297" fill="#526379" font-size="15" font-weight="500" text-anchor="middle">Dec 11</text>
+  <rect x="328.5" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-12: 0</title>
+  </rect>
+  <rect x="348.4" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-13: 0</title>
+  </rect>
+  <rect x="368.3" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-14: 0</title>
+  </rect>
+  <rect x="388.2" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-15: 0</title>
+  </rect>
+  <rect x="408.1" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-16: 0</title>
+  </rect>
+  <rect x="428.0" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-17: 0</title>
+  </rect>
+  <rect x="447.9" y="254.7" width="13" height="15.3" rx="3" fill="#0a946e">
+    <title>2026-12-18: 12</title>
+  </rect>
+  <text x="453.9" y="297" fill="#526379" font-size="15" font-weight="500" text-anchor="middle">Dec 18</text>
+  <rect x="467.8" y="200.0" width="13" height="70.0" rx="3" fill="#0a946e">
+    <title>2026-12-19: 55</title>
+  </rect>
+  <text x="473.79999999999995" y="194" fill="#087359" font-size="14" font-weight="700" text-anchor="middle">55</text>
+  <rect x="487.7" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-20: 0</title>
+  </rect>
+  <rect x="507.6" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-21: 0</title>
+  </rect>
+  <rect x="527.5" y="229.3" width="13" height="40.7" rx="3" fill="#0a946e">
+    <title>2026-12-22: 32</title>
+  </rect>
+  <rect x="547.4" y="263.6" width="13" height="6.4" rx="3" fill="#0a946e">
+    <title>2026-12-23: 5</title>
+  </rect>
+  <rect x="567.3" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-24: 0</title>
+  </rect>
+  <rect x="587.2" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-25: 0</title>
+  </rect>
+  <rect x="607.1" y="267" width="13" height="3" rx="3" fill="#dbe4eb">
+    <title>2026-12-26: 0</title>
+  </rect>
+  <text x="589" y="297" fill="#526379" font-size="15" font-weight="500" text-anchor="middle">Dec 26</text>
+</svg>
