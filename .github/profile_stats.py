@@ -1,5 +1,6 @@
 """Build the README graphics from public GitHub activity and language byte counts."""
 
+import argparse
 import json
 import os
 import re
@@ -181,11 +182,16 @@ def streak_chart(data):
 
 
 if __name__ == "__main__":
-    charts = {
-        "github-activity": activity_chart(contributions()),
-        "languages": language_chart(languages()),
-        "streak": streak_chart(json.loads(fetch(f"https://streak-stats.demolab.com/?user={USER}&type=json"))),
-    }
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("charts", nargs="?", choices=("all", "analytics", "streak"), default="all")
+    selection = parser.parse_args().charts
+    charts = {}
+    if selection in ("all", "analytics"):
+        charts["github-activity"] = activity_chart(contributions())
+        charts["languages"] = language_chart(languages())
+    if selection in ("all", "streak"):
+        streak_url = f"https://streak-stats.demolab.com/?user={USER}&type=json"
+        charts["streak"] = streak_chart(json.loads(fetch(streak_url)))
     for name, chart in charts.items():
         ET.indent(chart)
         ET.ElementTree(chart).write(OUTPUT / f"{name}.svg", encoding="utf-8")
